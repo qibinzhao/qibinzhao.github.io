@@ -309,7 +309,18 @@
   photo: YuchenCong.jpg
   info: Part-time Worker
   url: ''
-  email: 
+  email:
+  number_educ: 0
+  education1: TBD
+  education2: TBD
+
+  # --------------------------------------------------------------
+
+- name: Guofeng Tong
+  photo: None.png
+  info: Part-time Worker
+  url: ''
+  email:
   number_educ: 0
   education1: TBD
   education2: TBD

@@ -1,11 +1,11 @@
 ---
 layout: splash
 $paragraph-indent: true
-permalink: /publications/083-publications/
+permalink: /publications/081-publications/
 year: 2027
 type: conference
-title: 'PAIR3D: Learning Physics-Aligned and Visually Consistent 3D Scene Layouts from Verifiable Rewards'
-authors: Z. Chen, K. Zhou, H. Huang, Y. Xiu, J. Li and G. Tan
+title: 'Hierarchical Multi-Subspace Low-Rank Compression for Large Language Models'
+authors: Y. Qiu, A. Wang, H. Huang, G. Zhou and Q. Zhao
 venue: The Fifteenth International Conference on Learning Representations(ICLR), 2027
 picture: 
 links:

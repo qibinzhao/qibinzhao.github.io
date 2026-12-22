@@ -15,9 +15,6 @@ links:
    - type: pdf
      display: PDF
      url: https://arxiv.org/abs/2403.16067
-   - type: code
-     display: Code
-     url: https://github.com/glin2022/AGDM
 bibtex: '@article{LIN2025107705,
 title = {Adversarial guided diffusion models for adversarial purification},
 author={Lin, Guang and Tao, Zerui and Zhang, Jianhai and Tanaka, Toshihisa and Zhao, Qibin},

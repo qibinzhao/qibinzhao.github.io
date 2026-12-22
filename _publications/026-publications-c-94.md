@@ -9,15 +9,12 @@ authors: G. Lin, T. Tanaka, and Q. Zhao
 venue: Fortieth Conference on Neural Information Processing Systems (NeurIPS), 2026
 picture: 
 links:
-  # - type: pdf
-  #   display: openreview
-  #   url: https://openreview.net/forum?id=1ZIjW3LFcH
-  # - type: pdf
-  #   display: Poster
-  #   url: 
-  # - type: code
-  #   display: Code
-  #   url: https://github.com/pingzaiwang/LpSq-QuasiNorm
+   - type: website
+     display: Paper
+     url: https://openreview.net/forum?id=aFs3FmmvmA
+   - type: code
+     display: Code
+     url: https://github.com/glin2022/tnqe
 ---
 
 <script>

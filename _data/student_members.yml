@@ -305,6 +305,17 @@
 
   # --------------------------------------------------------------
 
+- name: Xun Wu
+  photo: None.png
+  info: Student Trainee
+  url: ''
+  email:
+  number_educ: 0
+  education1: TBD
+  education2: TBD
+
+  # --------------------------------------------------------------
+
 - name: Yuchen Cong
   photo: YuchenCong.jpg
   info: Part-time Worker
